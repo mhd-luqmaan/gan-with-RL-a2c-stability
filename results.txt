@@ -1,0 +1,92 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 3060 Laptop GPU
+VRAM: 6.4 GB
+Total training steps per model: 4680
+
+============================================================
+  PHASE 1: Training Traditional GAN (Minimax, Fixed LR)
+============================================================
+  [Traditional] Epoch 01/20 | D: 0.4323 | G: 3.1244
+  [Traditional] Epoch 02/20 | D: 0.5722 | G: 2.4105
+  [Traditional] Epoch 03/20 | D: 0.6918 | G: 1.9440
+  [Traditional] Epoch 04/20 | D: 0.7525 | G: 1.7726
+  [Traditional] Epoch 05/20 | D: 0.7427 | G: 1.7080
+  [Traditional] Epoch 06/20 | D: 0.7743 | G: 1.7858
+  [Traditional] Epoch 07/20 | D: 0.6719 | G: 1.9640
+  [Traditional] Epoch 08/20 | D: 0.6189 | G: 2.1715
+  [Traditional] Epoch 09/20 | D: 0.5786 | G: 2.2608
+  [Traditional] Epoch 10/20 | D: 0.3565 | G: 2.6953
+  [Traditional] Epoch 11/20 | D: 0.5917 | G: 2.3538
+  [Traditional] Epoch 12/20 | D: 0.1911 | G: 3.3573
+  [Traditional] Epoch 13/20 | D: 0.5709 | G: 2.4311
+  [Traditional] Epoch 14/20 | D: 0.3025 | G: 3.2728
+  [Traditional] Epoch 15/20 | D: 0.0536 | G: 4.1384
+  [Traditional] Epoch 16/20 | D: 0.5967 | G: 2.7844
+  [Traditional] Epoch 17/20 | D: 0.3003 | G: 3.2787
+  [Traditional] Epoch 18/20 | D: 0.3030 | G: 3.3680
+  [Traditional] Epoch 19/20 | D: 0.0357 | G: 4.5355
+  [Traditional] Epoch 20/20 | D: 0.4481 | G: 3.3540
+  Traditional GAN trained in 302.8s
+
+============================================================
+  PHASE 2: Training RL-Stabilized GAN (Actor-Critic)
+============================================================
+  [RL-A2C]      Epoch 01/20 | D: 0.7960 | G: 2.6620 | LR_G: 0.000115 | LR_D: 0.000131 | Smooth: 0.900 | Noise: 0.0417
+  [RL-A2C]      Epoch 02/20 | D: 0.8104 | G: 1.7217 | LR_G: 0.000051 | LR_D: 0.000072 | Smooth: 0.900 | Noise: 0.0333
+  [RL-A2C]      Epoch 03/20 | D: 0.6503 | G: 1.8247 | LR_G: 0.000020 | LR_D: 0.000024 | Smooth: 0.900 | Noise: 0.0250
+  [RL-A2C]      Epoch 04/20 | D: 0.6439 | G: 1.8300 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0167
+  [RL-A2C]      Epoch 05/20 | D: 0.6417 | G: 1.8642 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0083
+  [RL-A2C]      Epoch 06/20 | D: 0.6482 | G: 1.9018 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 07/20 | D: 0.6758 | G: 1.8678 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 08/20 | D: 0.6947 | G: 1.8116 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 09/20 | D: 0.6938 | G: 1.8165 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 10/20 | D: 0.6998 | G: 1.8324 | LR_G: 0.000020 | LR_D: 0.000021 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 11/20 | D: 0.6996 | G: 1.8142 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 12/20 | D: 0.7006 | G: 1.8232 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 13/20 | D: 0.6999 | G: 1.8285 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 14/20 | D: 0.6872 | G: 1.8332 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 15/20 | D: 0.6864 | G: 1.8837 | LR_G: 0.000020 | LR_D: 0.000020 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 16/20 | D: 0.6736 | G: 1.8994 | LR_G: 0.000020 | LR_D: 0.000022 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 17/20 | D: 0.6659 | G: 1.9412 | LR_G: 0.000020 | LR_D: 0.000022 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 18/20 | D: 0.6493 | G: 1.9770 | LR_G: 0.000020 | LR_D: 0.000022 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 19/20 | D: 0.8669 | G: 2.2242 | LR_G: 0.000020 | LR_D: 0.000204 | Smooth: 0.900 | Noise: 0.0000
+  [RL-A2C]      Epoch 20/20 | D: 1.9725 | G: 1.6504 | LR_G: 0.000020 | LR_D: 0.001140 | Smooth: 0.900 | Noise: 0.0000
+  RL-Stabilized GAN trained in 336.7s
+
+============================================================
+  PHASE 3: Comparative Analysis
+============================================================
+
+============================================================
+  TRADITIONAL GAN
+============================================================
+  Generator     | Var: 1.369027 | Std: 1.170054
+  Discriminator | Var: 0.238469 | Std: 0.488333
+  Combined Variance:       1.607496
+  Late-Training Var (G+D): 1.804816
+============================================================
+
+============================================================
+  RL-STABILIZED GAN (A2C)
+============================================================
+  Generator     | Var: 0.289999 | Std: 0.538515
+  Discriminator | Var: 0.126786 | Std: 0.356070
+  Combined Variance:       0.416785
+  Late-Training Var (G+D): 0.986590
+============================================================
+
+  Full-Training Variance Reduction (RL vs Traditional):
+    Generator:     +78.82%
+    Discriminator: +46.83%
+
+  Late-Training Variance Reduction (last 25%):
+    Generator:     +62.91%
+    Discriminator: -37.69%
+
+  VERDICT: RL-Stabilized (A2C) is MORE stable overall
+    Traditional combined var: 1.607496
+    RL-A2C combined var:      0.416785
+
+[DONE] Plot saved -> gan_stability_comparison.png
+
+[DONE] All results saved -> results.txt
